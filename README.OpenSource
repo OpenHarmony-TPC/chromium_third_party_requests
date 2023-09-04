@@ -2,7 +2,7 @@
     {
         "Name": "chromium_third_party_requests",                   # 上游开源软件名全称
         "License": "Sample","GPLStyleLicense"          # 上游开源软件中包含的许可证信息
-        "License File": "LICENSE", "Sample","GPLStyleLicense"      # 许可证所在文件路径
+        "License File": "LICENSE",       # 许可证所在文件路径
         "Version Number": "c7e0fc087ceeadb8b4c84a0953a422c474093d6d",
         "Upstream URL": "https://chromium.googlesource.com/external/github.com/kennethreitz/requests.git@c7e0fc087ceeadb8b4c84a0953a422c474093d6d",   # 上游软件包发布地址
         "Description": "第三方软件requests"           # 开源软件功能描述
