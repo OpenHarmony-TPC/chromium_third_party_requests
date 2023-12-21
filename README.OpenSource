@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "requests",
+        "License": "Apache-2.0",
+        "License File": "LICENSE",
+        "Version Number": "c7e0fc087ceeadb8b4c84a0953a422c474093d6d",
+        "Owner": "huangjiewen2@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/kennethreitz/requests.git@c7e0fc087ceeadb8b4c84a0953a422c474093d6d",
+        "Description": "第三方软件requests，可以通过它进行网络请求、获取网页数据，功能强大而且特别好用"
+    }
+]
